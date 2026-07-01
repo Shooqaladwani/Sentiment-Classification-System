@@ -78,7 +78,7 @@ NLP-Project
 Clone the repository:
 
 ```bash
-git clone https://github.com/USERNAME/NLP-Project.git
+git clone [https://github.com/USERNAME/NLP-Project.git](https://github.com/Shooqaladwani/Sentiment-Classification-System.git)
 
 cd NLP-Project
 ```
